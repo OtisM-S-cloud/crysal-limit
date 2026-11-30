@@ -1,0 +1,21 @@
+{
+	"schemaVersion": 1,
+	"id": "crystallimit",
+	"version": "${version}",
+	"name": "Crystal Limit",
+	"description": "Auf jedem Obsidian-Block koennen insgesamt nur 2 End-Kristalle platziert werden.",
+	"authors": ["You"],
+	"license": "MIT",
+	"icon": "assets/crystallimit/icon.png",
+	"environment": "*",
+	"entrypoints": {
+		"main": ["de.crystallimit.CrystalLimitMod"]
+	},
+	"mixins": ["crystallimit.mixins.json"],
+	"depends": {
+		"fabricloader": ">=0.19.5",
+		"minecraft": "~26.3",
+		"java": ">=25",
+		"fabric-api": "*"
+	}
+}
